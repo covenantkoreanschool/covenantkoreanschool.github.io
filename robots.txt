@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://covenantkoreanschool.github.io/sitemap.xml
